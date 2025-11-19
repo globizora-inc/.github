@@ -5,7 +5,7 @@ Building production APIs, data pipelines, and SaaS automation.
 
 - 🌐 Website: https://globizora.com
 - ✉️ Contact: info@globizora.com
-- 📍 Sheridan, Wyoming, USA (Remote-first)
+- 📍 Shenyang, China (Remote-first)
 
 ## What we build
 - 🔑 Commercial APIs with JWT auth & API keys  
